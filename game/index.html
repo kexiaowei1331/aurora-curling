@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AURORA CURLING — Championship Ice</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap"><div id="stage">
+  <canvas id="cv" width="1280" height="720"></canvas>
+  <div id="hud" class="panel">
+    <div id="logo">AURORA CURLING<small>CHAMPIONSHIP ICE</small></div>
+    <div class="score"><div class="dot red"></div><span>YOU</span><b id="scoreYou">0</b></div>
+    <div class="score"><div class="dot blue"></div><span>CPU</span><b id="scoreCpu">0</b></div>
+    <div id="ends"></div>
+  </div>
+  <div id="msg">Aim with the mouse — hold to charge, release to throw!</div>
+  <div id="controls" class="panel">
+    <h3>DELIVERY</h3>
+    <div class="row"><label>POWER</label><div class="bar"><i id="powerFill"></i></div><span id="powerNum">0%</span></div>
+    <div class="row"><label>SPIN</label><div class="spinbtns">
+      <button id="spinL">&#8630; Curl L</button><button id="spin0" class="on">Straight</button><button id="spinR">Curl R &#8631;</button>
+    </div></div>
+    <div class="row"><label>SWEEP</label><div class="bar"><i id="sweepFill" style="width:100%"></i></div><span>hold S</span></div>
+    <button id="throwBtn">HOLD TO CHARGE &mdash; RELEASE TO THROW</button>
+  </div>
+  <div id="help" class="panel">
+    <b>Mouse</b> aim &nbsp;<b>Hold / release</b> throw<br>
+    <b>A / D</b> spin &nbsp;<b>S (hold)</b> sweep the ice<br>
+    Sweeping = stone travels <b>farther &amp; straighter</b>.<br>
+    Closest to the button scores. 3 ends, 4 stones each.
+  </div>
+  <div id="overlay"><div id="card">
+    <h1>AURORA CURLING</h1><h2>CHAMPIONSHIP ICE</h2>
+    <p id="cardText">Out-draw the CPU across <b>3 ends</b>. Aim with the mouse, hold to charge your delivery, pick a curl, then sweep the ice to stretch the shot. Knock their stones out — or guard your own.</p>
+    <button id="startBtn">STEP ONTO THE ICE</button>
+  </div></div>
+</div></div>
+<script src="game.js"></script>
+</body>
+</html>
